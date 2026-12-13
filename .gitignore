@@ -1,0 +1,5 @@
+# Fichiers generes et executables locaux
+.dart_tool/
+build/
+pendu_exe
+*.exe
